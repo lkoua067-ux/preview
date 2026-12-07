@@ -23,7 +23,7 @@ root.append(sidebar, main, dock);
 
 function renderSidebar() {
   sidebar.replaceChildren(...[
-    h('div', { class: 'logo' }, h('img', { src: 'icons/icon.svg', alt: '' }), h('span', {}, 'Preview')),
+    h('div', { class: 'logo' }, h('img', { src: 'icon.svg', alt: '' }), h('span', {}, 'Preview')),
     h('div', { class: 'side-label' }, 'Marques'),
     state.brands.map((b) => h('button', {
       class: `brand-item ${b.id === state.brandId ? 'active' : ''}`,
